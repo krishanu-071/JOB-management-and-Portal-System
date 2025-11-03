@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "title": "Senior Frontend Developer",
+    "company": "IIIT Kottayam",
+    "description": "We are looking for an experienced Frontend Developer to join our team...",
+    "requirements": [
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "Redux"
+    ],
+    "location": "San Francisco, CA",
+    "salary": 120000,
+    "category": "Technology",
+    "employerId": 1,
+    "postedDate": "2025-10-05T08:05:45.067Z",
+    "isActive": true,
+    "applications": 1
+  },
+  {
+    "id": 2,
+    "title": "Backend Engineer",
+    "company": "IIIT Kottayam",
+    "description": "Join our backend team to build scalable APIs...",
+    "requirements": [
+      "Node.js",
+      "MongoDB",
+      "Express",
+      "Python",
+      "AWS"
+    ],
+    "location": "Remote",
+    "salary": 110000,
+    "category": "Technology",
+    "employerId": 1,
+    "postedDate": "2025-10-05T08:05:45.067Z",
+    "isActive": true,
+    "applications": 1
+  },
+  {
+    "id": 3,
+    "title": "Full Stack Developer",
+    "company": "IIIT Kottayam",
+    "description": "Looking for a developer comfortable with both frontend and backend...",
+    "requirements": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "SQL",
+      "REST APIs"
+    ],
+    "location": "New York, NY",
+    "salary": 100000,
+    "category": "Technology",
+    "employerId": 1,
+    "postedDate": "2025-10-05T08:05:45.067Z",
+    "isActive": true,
+    "applications": 1
+  },
+  {
+    "id": 4,
+    "title": "DevOps Engineer",
+    "company": "Cloud Systems Ltd.",
+    "description": "Manage our cloud infrastructure and deployment pipelines...",
+    "requirements": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "Linux"
+    ],
+    "location": "Austin, TX",
+    "salary": 130000,
+    "category": "DevOps",
+    "employerId": 1,
+    "postedDate": "2025-10-05T08:05:45.067Z",
+    "isActive": true,
+    "applications": 1
+  }
+]

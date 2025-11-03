@@ -1,0 +1,19 @@
+{
+  "name": "job-portal",
+  "version": "1.0.0",
+  "description": "A fictional job portal demonstrating data structures and algorithms",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "job-portal",
+    "data-structures",
+    "algorithms",
+    "javascript"
+  ],
+  "author": "Krishanu Das",
+  "license": "MIT"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "jobId": 2,
+    "userId": 2,
+    "coverLetter": "i am krishanu",
+    "status": "pending",
+    "appliedDate": "2025-10-05T12:35:27.567Z"
+  },
+  {
+    "id": 2,
+    "jobId": 1,
+    "userId": 2,
+    "coverLetter": "i am krishanu das",
+    "status": "pending",
+    "appliedDate": "2025-10-05T14:41:46.911Z"
+  },
+  {
+    "id": 3,
+    "jobId": 3,
+    "userId": 2,
+    "coverLetter": "test",
+    "status": "pending",
+    "appliedDate": "2025-11-02T17:39:27.534Z"
+  },
+  {
+    "id": 4,
+    "jobId": 4,
+    "userId": 2,
+    "coverLetter": "test",
+    "status": "pending",
+    "appliedDate": "2025-11-02T17:54:32.853Z"
+  }
+]

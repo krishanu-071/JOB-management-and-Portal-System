@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "name": "IIIT Kottayam",
+    "email": "hr@email.com",
+    "password": "password123",
+    "userType": "employer",
+    "skills": [],
+    "createdAt": "2025-10-05T08:05:45.065Z"
+  },
+  {
+    "id": 2,
+    "name": "Krishanu Das",
+    "email": "krishanu@email.com",
+    "password": "password123",
+    "userType": "job_seeker",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Python",
+      "HTML",
+      "CSS"
+    ],
+    
+    "createdAt": "2025-10-05T08:05:45.066Z"
+  },
+  {
+    "id": 3,
+    "name": "Kalyan Das",
+    "email": "kalyan@email.com",
+    "password": "password123",
+    "userType": "job_seeker",
+    "skills": [
+      "javascript",
+      "java",
+      "react",
+      "angular"
+    ],
+    "createdAt": "2025-11-03T04:52:36.949Z"
+  }
+]
